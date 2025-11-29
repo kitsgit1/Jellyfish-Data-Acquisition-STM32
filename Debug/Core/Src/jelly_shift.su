@@ -1,0 +1,5 @@
+../Core/Src/jelly_shift.c:26:6:jelly_shift_init	8	static
+../Core/Src/jelly_shift.c:33:20:srclk_pulse	8	static,ignoring_inline_asm
+../Core/Src/jelly_shift.c:38:20:rclk_pulse	8	static,ignoring_inline_asm
+../Core/Src/jelly_shift.c:44:6:jelly_shift_write_chain	32	static
+../Core/Src/jelly_shift.c:56:6:jelly_shift_set_electrode	32	static

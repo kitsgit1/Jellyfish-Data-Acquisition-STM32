@@ -1,0 +1,5 @@
+../Core/Src/jelly_psram.c:17:6:jelly_psram_init	8	static
+../Core/Src/jelly_psram.c:27:10:jelly_psram_free_bytes	4	static
+../Core/Src/jelly_psram.c:32:5:jelly_psram_store_frame	24	static
+../Core/Src/jelly_psram.c:50:5:jelly_psram_resend_frame	56	static
+../Core/Src/jelly_psram.c:63:6:jelly_psram_poll	4	static

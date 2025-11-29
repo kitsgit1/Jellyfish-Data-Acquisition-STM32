@@ -1,0 +1,4 @@
+../Core/Src/jelly_sd.c:6:6:jelly_sd_init	16	static
+../Core/Src/jelly_sd.c:21:6:jelly_sd_update	16	static
+../Core/Src/jelly_sd.c:26:6:jelly_sd_write_frame	32	static
+../Core/Src/jelly_sd.c:34:6:jelly_sd_close	16	static

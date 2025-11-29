@@ -1,0 +1,8 @@
+../Core/Src/jelly_usb.c:35:23:_cdc_transmit	1
+../Core/Src/jelly_usb.c:75:6:jelly_usb_init	1
+../Core/Src/jelly_usb.c:83:6:jelly_usb_poll	1
+../Core/Src/jelly_usb.c:90:6:jelly_usb_on_receive	13
+../Core/Src/jelly_usb.c:193:12:_build_and_send	7
+../Core/Src/jelly_usb.c:238:5:jelly_usb_send_frame	1
+../Core/Src/jelly_usb.c:245:5:jelly_usb_send_status	1
+../Core/Src/jelly_usb.c:266:13:_handle_command_packet	14

@@ -1,0 +1,3 @@
+../Core/Src/jelly_adc.c:15:6:jelly_adc_init	16	static
+../Core/Src/jelly_adc.c:21:6:jelly_adc_on_dma_done	56	static
+../Core/Src/jelly_adc.c:42:6:jelly_adc_continuous_acquisition	80	static

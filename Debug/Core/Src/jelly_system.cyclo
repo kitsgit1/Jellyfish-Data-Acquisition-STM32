@@ -1,0 +1,4 @@
+../Core/Src/jelly_system.c:12:6:Jelly_InitFromCubeMX	1
+../Core/Src/jelly_system.c:32:6:Jelly_ProcessLoop	2
+../Core/Src/jelly_system.c:51:6:jelly_adc_dma_callback	1
+../Core/Src/jelly_system.c:57:17:jelly_get_sys	1
